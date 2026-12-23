@@ -1,0 +1,57 @@
+digraph Case2Arch {
+    rankdir=TD;
+    bgcolor="white";
+    fontname="DejaVu Sans";
+    node [shape=box, style="rounded,filled", fillcolor="#F8FAFC", color="#334155", fontname="DejaVu Sans", fontsize=10, margin="0.14,0.08"];
+    edge [color="#475569", fontname="DejaVu Sans", fontsize=9];
+
+    subgraph cluster_untrusted {
+        label="Untrusted Input Boundary";
+        style="dashed,rounded";
+        color="#B91C1C";
+        fontsize=11;
+
+        Upload [label="Input Document\n(PDF / TXT / Image)"];
+        SecCheck [label="File & Path Validator\n(Extension, 5MB Size, Traversal)"];
+        Upload -> SecCheck;
+    }
+
+    subgraph cluster_local {
+        label="Trusted Local Processing Environment";
+        style="rounded,filled";
+        fillcolor="#F1F5F9";
+        color="#0F172A";
+        fontsize=11;
+
+        SafeFail [label="Safe Rejection\n(rejected_invalid_file)", fillcolor="#FEE2E2", color="#B91C1C"];
+        Loader [label="Text Loader\n(pypdf / UTF-8)"];
+        Redact [label="PII Redactor\n(Email, Phone, NPWP, Bank Acct)", fillcolor="#ECFDF5", color="#047857"];
+        Policy [shape=diamond, label="Privacy Policy Gate\n(llm_mode + sensitivity\n+ allow_external)", fillcolor="#FEF3C7", color="#B45309"];
+        LocalLLM [label="Local Ollama (Default)\nllama3.1:8b @ localhost:11434\nZero External Transfer", fillcolor="#DBEAFE", color="#1D4ED8"];
+        Blocked [label="PrivacyPolicyError\n(blocked_by_policy)", fillcolor="#FEE2E2", color="#B91C1C"];
+        Validate [label="Pydantic ExtractedInvoice\n+ Heuristic Confidence (>=0.75)"];
+        OutputJSON [label="Structured JSON\n(status: ok)", fillcolor="#DCFCE7", color="#15803D"];
+        ManualReview [label="Manual Review Queue\n(status: manual_review)", fillcolor="#FEF9C3", color="#A16207"];
+
+        SecCheck -> SafeFail [label="Invalid"];
+        SecCheck -> Loader [label="Valid"];
+        Loader -> Redact -> Policy;
+        Policy -> LocalLLM [label="local_ollama"];
+        Policy -> Blocked [label="cloud + confidential\nor unapproved"];
+        LocalLLM -> Validate;
+        Validate -> OutputJSON [label="Valid & >=0.75"];
+        Validate -> ManualReview [label="Missing / Low Conf"];
+    }
+
+    subgraph cluster_external {
+        label="Optional External Cloud (Redacted Non-Confidential Only)";
+        style="dashed,rounded";
+        color="#7C3AED";
+        fontsize=10;
+
+        CloudLLM [label="Ollama Cloud (Opt-in)\ngpt-oss:20b @ ollama.com", fillcolor="#F3E8FF", color="#6D28D9"];
+    }
+
+    Policy -> CloudLLM [label="cloud + standard\n+ allow_external=True"];
+    CloudLLM -> Validate [label="Fallback to local\non HTTP error"];
+}

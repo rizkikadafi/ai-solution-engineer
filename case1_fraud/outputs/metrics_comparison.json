@@ -1,0 +1,80 @@
+{
+  "model_version": "fraud-v0.1.0",
+  "split_summary": {
+    "train_rows": 2352,
+    "val_rows": 588,
+    "test_rows": 980,
+    "train_start": "2026-09-01 00:27:09.951435+00:00",
+    "train_end": "2026-10-06 06:01:41.049409+00:00",
+    "val_start": "2026-10-06 06:01:52.910262+00:00",
+    "val_end": "2026-10-15 09:31:07.431535+00:00",
+    "test_start": "2026-10-15 09:48:37.945880+00:00",
+    "test_end": "2026-10-30 23:39:43.506564+00:00"
+  },
+  "test_metrics": {
+    "rule_baseline": {
+      "threshold": 0.6,
+      "precision": 0.7895,
+      "recall": 0.5556,
+      "f1": 0.6522,
+      "pr_auc": 0.5632,
+      "accuracy": 0.9837,
+      "confusion_matrix": {
+        "tn": 949,
+        "fp": 4,
+        "fn": 12,
+        "tp": 15
+      },
+      "review_capacity": 50,
+      "precision_at_k": 0.36,
+      "recall_at_k": 0.6667,
+      "positives_caught_at_k": 18,
+      "total_positives": 27,
+      "total_samples": 980,
+      "base_rate": 0.0276
+    },
+    "logistic_regression": {
+      "threshold": 0.7,
+      "precision": 0.5952,
+      "recall": 0.9259,
+      "f1": 0.7246,
+      "pr_auc": 0.8596,
+      "accuracy": 0.9806,
+      "confusion_matrix": {
+        "tn": 936,
+        "fp": 17,
+        "fn": 2,
+        "tp": 25
+      },
+      "review_capacity": 50,
+      "precision_at_k": 0.5,
+      "recall_at_k": 0.9259,
+      "positives_caught_at_k": 25,
+      "total_positives": 27,
+      "total_samples": 980,
+      "base_rate": 0.0276
+    },
+    "hist_gradient_boosting": {
+      "threshold": 0.6,
+      "precision": 0.9231,
+      "recall": 0.8889,
+      "f1": 0.9057,
+      "pr_auc": 0.9212,
+      "accuracy": 0.9949,
+      "confusion_matrix": {
+        "tn": 951,
+        "fp": 2,
+        "fn": 3,
+        "tp": 24
+      },
+      "review_capacity": 50,
+      "precision_at_k": 0.5,
+      "recall_at_k": 0.9259,
+      "positives_caught_at_k": 25,
+      "total_positives": 27,
+      "total_samples": 980,
+      "base_rate": 0.0276
+    }
+  },
+  "selected_model": "hist_gradient_boosting"
+}

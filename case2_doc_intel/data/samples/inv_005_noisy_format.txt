@@ -1,0 +1,6 @@
+*** PAYMENT NOTICE ***
+inv_no :: INV/2026/055
+Vendor - PT Sinar Digital
+Date: 12/11/2026 (DD/MM/YYYY)
+Currency -> IDR
+Tax: 88,000 | TOTAL PAYABLE: 888,000

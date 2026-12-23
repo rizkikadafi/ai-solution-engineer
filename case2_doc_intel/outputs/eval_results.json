@@ -1,0 +1,58 @@
+{
+  "regex_baseline": {
+    "documents_total": 8,
+    "documents_evaluated": 8,
+    "documents_blocked_by_policy": 0,
+    "field_exact_match": 0.7917,
+    "field_normalized_accuracy": 0.7917,
+    "missing_field_rate": 0.2045,
+    "manual_review_rate": 0.5,
+    "per_field_accuracy": {
+      "invoice_number": 0.75,
+      "vendor_name": 0.875,
+      "invoice_date": 0.75,
+      "currency": 0.875,
+      "total_amount": 0.75,
+      "tax_amount": 0.75
+    },
+    "error_breakdown": {
+      "missing_field": 9,
+      "format_or_normalization": 0,
+      "wrong_value": 1,
+      "blocked_by_policy": 0,
+      "backend_error": 0
+    },
+    "avg_latency_ms": 3.62,
+    "p95_latency_ms": 8.61,
+    "avg_tokens_per_doc": 0.0,
+    "estimated_cost_per_doc_usd": 0.0
+  },
+  "local_ollama": {
+    "documents_total": 8,
+    "documents_evaluated": 8,
+    "documents_blocked_by_policy": 0,
+    "field_exact_match": 0.9792,
+    "field_normalized_accuracy": 0.9792,
+    "missing_field_rate": 0.0,
+    "manual_review_rate": 0.25,
+    "per_field_accuracy": {
+      "invoice_number": 1.0,
+      "vendor_name": 1.0,
+      "invoice_date": 1.0,
+      "currency": 1.0,
+      "total_amount": 0.875,
+      "tax_amount": 1.0
+    },
+    "error_breakdown": {
+      "missing_field": 0,
+      "format_or_normalization": 0,
+      "wrong_value": 1,
+      "blocked_by_policy": 0,
+      "backend_error": 0
+    },
+    "avg_latency_ms": 97659.01,
+    "p95_latency_ms": 153632.64,
+    "avg_tokens_per_doc": 330.9,
+    "estimated_cost_per_doc_usd": 0.0
+  }
+}

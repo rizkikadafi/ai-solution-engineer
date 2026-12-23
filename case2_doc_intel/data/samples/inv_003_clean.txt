@@ -1,0 +1,7 @@
+BILLING STATEMENT
+Invoice No: INV-2026-003
+Vendor: CV Karya Mandiri
+Date: 2026-11-07
+Currency: IDR
+Tax: 500000
+Total: 5500000

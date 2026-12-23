@@ -1,0 +1,276 @@
+[
+  {
+    "doc_id": "inv_001",
+    "expected": {
+      "invoice_number": "INV-2026-001",
+      "vendor_name": "PT Nusantara Cloud",
+      "invoice_date": "2026-11-01",
+      "currency": "IDR",
+      "total_amount": 1110000.0,
+      "tax_amount": 110000.0
+    },
+    "result": {
+      "source_file": "inv_001_clean.pdf",
+      "status": "ok",
+      "sensitivity": "standard",
+      "llm_backend_used": "local_ollama:llama3.1:8b",
+      "extracted": {
+        "invoice_number": "INV-2026-001",
+        "vendor_name": "PT Nusantara Cloud",
+        "invoice_date": "2026-11-01",
+        "currency": "IDR",
+        "total_amount": 1110000.0,
+        "tax_amount": 110000.0,
+        "heuristic_confidence": 1.0,
+        "missing_fields": [],
+        "needs_manual_review": false,
+        "review_reasons": []
+      },
+      "error_message": null,
+      "latency_ms": 182047.44,
+      "prompt_tokens": 261,
+      "completion_tokens": 81
+    }
+  },
+  {
+    "doc_id": "inv_002",
+    "expected": {
+      "invoice_number": "INV-US-2045",
+      "vendor_name": "Acme Data Systems Inc.",
+      "invoice_date": "2026-11-04",
+      "currency": "USD",
+      "total_amount": 2450.0,
+      "tax_amount": 245.0
+    },
+    "result": {
+      "source_file": "inv_002_clean_usd.pdf",
+      "status": "ok",
+      "sensitivity": "standard",
+      "llm_backend_used": "local_ollama:llama3.1:8b",
+      "extracted": {
+        "invoice_number": "INV-US-2045",
+        "vendor_name": "Acme Data Systems Inc.",
+        "invoice_date": "2026-11-04",
+        "currency": "USD",
+        "total_amount": 2450.0,
+        "tax_amount": 245.0,
+        "heuristic_confidence": 1.0,
+        "missing_fields": [],
+        "needs_manual_review": false,
+        "review_reasons": []
+      },
+      "error_message": null,
+      "latency_ms": 86575.89,
+      "prompt_tokens": 252,
+      "completion_tokens": 76
+    }
+  },
+  {
+    "doc_id": "inv_003",
+    "expected": {
+      "invoice_number": "INV-2026-003",
+      "vendor_name": "CV Karya Mandiri",
+      "invoice_date": "2026-11-07",
+      "currency": "IDR",
+      "total_amount": 5500000.0,
+      "tax_amount": 500000.0
+    },
+    "result": {
+      "source_file": "inv_003_clean.txt",
+      "status": "ok",
+      "sensitivity": "standard",
+      "llm_backend_used": "local_ollama:llama3.1:8b",
+      "extracted": {
+        "invoice_number": "INV-2026-003",
+        "vendor_name": "CV Karya Mandiri",
+        "invoice_date": "2026-11-07",
+        "currency": "IDR",
+        "total_amount": 5500000.0,
+        "tax_amount": 500000.0,
+        "heuristic_confidence": 1.0,
+        "missing_fields": [],
+        "needs_manual_review": false,
+        "review_reasons": []
+      },
+      "error_message": null,
+      "latency_ms": 88981.69,
+      "prompt_tokens": 246,
+      "completion_tokens": 80
+    }
+  },
+  {
+    "doc_id": "inv_004",
+    "expected": {
+      "invoice_number": "BILL-9921",
+      "vendor_name": "PT Solusi Analitik",
+      "invoice_date": "2026-11-09",
+      "currency": "IDR",
+      "total_amount": 3330000.0,
+      "tax_amount": 330000.0
+    },
+    "result": {
+      "source_file": "inv_004_varied_labels.pdf",
+      "status": "ok",
+      "sensitivity": "standard",
+      "llm_backend_used": "local_ollama:llama3.1:8b",
+      "extracted": {
+        "invoice_number": "BILL-9921",
+        "vendor_name": "PT Solusi Analitik",
+        "invoice_date": "2026-11-09",
+        "currency": "IDR",
+        "total_amount": 3333000.0,
+        "tax_amount": 330000.0,
+        "heuristic_confidence": 1.0,
+        "missing_fields": [],
+        "needs_manual_review": false,
+        "review_reasons": []
+      },
+      "error_message": null,
+      "latency_ms": 86378.76,
+      "prompt_tokens": 256,
+      "completion_tokens": 79
+    }
+  },
+  {
+    "doc_id": "inv_005",
+    "expected": {
+      "invoice_number": "INV/2026/055",
+      "vendor_name": "PT Sinar Digital",
+      "invoice_date": "2026-11-12",
+      "currency": "IDR",
+      "total_amount": 888000.0,
+      "tax_amount": 88000.0
+    },
+    "result": {
+      "source_file": "inv_005_noisy_format.txt",
+      "status": "ok",
+      "sensitivity": "standard",
+      "llm_backend_used": "local_ollama:llama3.1:8b",
+      "extracted": {
+        "invoice_number": "INV/2026/055",
+        "vendor_name": "PT Sinar Digital",
+        "invoice_date": "2026-11-12",
+        "currency": "IDR",
+        "total_amount": 888000.0,
+        "tax_amount": 88000.0,
+        "heuristic_confidence": 1.0,
+        "missing_fields": [],
+        "needs_manual_review": false,
+        "review_reasons": []
+      },
+      "error_message": null,
+      "latency_ms": 83077.97,
+      "prompt_tokens": 252,
+      "completion_tokens": 78
+    }
+  },
+  {
+    "doc_id": "inv_006",
+    "expected": {
+      "invoice_number": "INV-2026-006",
+      "vendor_name": "PT Mega Logistik",
+      "invoice_date": null,
+      "currency": "IDR",
+      "total_amount": 1650000.0,
+      "tax_amount": 150000.0
+    },
+    "result": {
+      "source_file": "inv_006_missing_date.pdf",
+      "status": "manual_review",
+      "sensitivity": "standard",
+      "llm_backend_used": "local_ollama:llama3.1:8b",
+      "extracted": {
+        "invoice_number": "INV-2026-006",
+        "vendor_name": "PT Mega Logistik",
+        "invoice_date": null,
+        "currency": "IDR",
+        "total_amount": 1650000.0,
+        "tax_amount": 150000.0,
+        "heuristic_confidence": 1.0,
+        "missing_fields": [
+          "invoice_date"
+        ],
+        "needs_manual_review": true,
+        "review_reasons": [
+          "Missing fields: invoice_date"
+        ]
+      },
+      "error_message": null,
+      "latency_ms": 76892.37,
+      "prompt_tokens": 236,
+      "completion_tokens": 66
+    }
+  },
+  {
+    "doc_id": "inv_007",
+    "expected": {
+      "invoice_number": "INV-2026-007",
+      "vendor_name": null,
+      "invoice_date": "2026-11-15",
+      "currency": "USD",
+      "total_amount": null,
+      "tax_amount": null
+    },
+    "result": {
+      "source_file": "inv_007_incomplete.txt",
+      "status": "manual_review",
+      "sensitivity": "standard",
+      "llm_backend_used": "local_ollama:llama3.1:8b",
+      "extracted": {
+        "invoice_number": "INV-2026-007",
+        "vendor_name": null,
+        "invoice_date": "2026-11-15",
+        "currency": "USD",
+        "total_amount": null,
+        "tax_amount": null,
+        "heuristic_confidence": 0.5,
+        "missing_fields": [
+          "vendor_name",
+          "total_amount"
+        ],
+        "needs_manual_review": true,
+        "review_reasons": [
+          "Missing fields: vendor_name, total_amount",
+          "Heuristic confidence 0.50 < threshold 0.75"
+        ]
+      },
+      "error_message": null,
+      "latency_ms": 76455.63,
+      "prompt_tokens": 237,
+      "completion_tokens": 69
+    }
+  },
+  {
+    "doc_id": "inv_008",
+    "expected": {
+      "invoice_number": "INV-2026-008",
+      "vendor_name": "PT Rahasia Sejahtera",
+      "invoice_date": "2026-11-18",
+      "currency": "IDR",
+      "total_amount": 2220000.0,
+      "tax_amount": 220000.0
+    },
+    "result": {
+      "source_file": "inv_008_confidential_pii.txt",
+      "status": "ok",
+      "sensitivity": "confidential",
+      "llm_backend_used": "local_ollama:llama3.1:8b",
+      "extracted": {
+        "invoice_number": "INV-2026-008",
+        "vendor_name": "PT Rahasia Sejahtera",
+        "invoice_date": "2026-11-18",
+        "currency": "IDR",
+        "total_amount": 2220000.0,
+        "tax_amount": 220000.0,
+        "heuristic_confidence": 1.0,
+        "missing_fields": [],
+        "needs_manual_review": false,
+        "review_reasons": []
+      },
+      "error_message": null,
+      "latency_ms": 100862.3,
+      "prompt_tokens": 296,
+      "completion_tokens": 82
+    }
+  }
+]

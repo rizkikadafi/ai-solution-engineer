@@ -1,0 +1,24 @@
+{
+  "questions_total": 12,
+  "answerable_questions": 5,
+  "refusal_expected_questions": 7,
+  "retrieval_recall_at_k": 1.0,
+  "answer_correctness_mean": 0.5491,
+  "faithfulness_groundedness_mean": 0.6116,
+  "citation_accuracy": 1.0,
+  "refusal_quality": {
+    "accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "tp": 7,
+    "fp": 0,
+    "fn": 0,
+    "tn": 5
+  },
+  "avg_latency_ms": 14491.26,
+  "p95_latency_ms": 50422.52,
+  "total_prompt_tokens": 1250,
+  "total_completion_tokens": 194,
+  "avg_tokens_per_request": 120.3,
+  "estimated_cost_per_request_usd": 0.0
+}

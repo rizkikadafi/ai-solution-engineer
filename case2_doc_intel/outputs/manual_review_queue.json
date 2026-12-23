@@ -1,0 +1,78 @@
+[
+  {
+    "doc_id": "inv_006",
+    "expected": {
+      "invoice_number": "INV-2026-006",
+      "vendor_name": "PT Mega Logistik",
+      "invoice_date": null,
+      "currency": "IDR",
+      "total_amount": 1650000.0,
+      "tax_amount": 150000.0
+    },
+    "result": {
+      "source_file": "inv_006_missing_date.pdf",
+      "status": "manual_review",
+      "sensitivity": "standard",
+      "llm_backend_used": "local_ollama:llama3.1:8b",
+      "extracted": {
+        "invoice_number": "INV-2026-006",
+        "vendor_name": "PT Mega Logistik",
+        "invoice_date": null,
+        "currency": "IDR",
+        "total_amount": 1650000.0,
+        "tax_amount": 150000.0,
+        "heuristic_confidence": 1.0,
+        "missing_fields": [
+          "invoice_date"
+        ],
+        "needs_manual_review": true,
+        "review_reasons": [
+          "Missing fields: invoice_date"
+        ]
+      },
+      "error_message": null,
+      "latency_ms": 76892.37,
+      "prompt_tokens": 236,
+      "completion_tokens": 66
+    }
+  },
+  {
+    "doc_id": "inv_007",
+    "expected": {
+      "invoice_number": "INV-2026-007",
+      "vendor_name": null,
+      "invoice_date": "2026-11-15",
+      "currency": "USD",
+      "total_amount": null,
+      "tax_amount": null
+    },
+    "result": {
+      "source_file": "inv_007_incomplete.txt",
+      "status": "manual_review",
+      "sensitivity": "standard",
+      "llm_backend_used": "local_ollama:llama3.1:8b",
+      "extracted": {
+        "invoice_number": "INV-2026-007",
+        "vendor_name": null,
+        "invoice_date": "2026-11-15",
+        "currency": "USD",
+        "total_amount": null,
+        "tax_amount": null,
+        "heuristic_confidence": 0.5,
+        "missing_fields": [
+          "vendor_name",
+          "total_amount"
+        ],
+        "needs_manual_review": true,
+        "review_reasons": [
+          "Missing fields: vendor_name, total_amount",
+          "Heuristic confidence 0.50 < threshold 0.75"
+        ]
+      },
+      "error_message": null,
+      "latency_ms": 76455.63,
+      "prompt_tokens": 237,
+      "completion_tokens": 69
+    }
+  }
+]

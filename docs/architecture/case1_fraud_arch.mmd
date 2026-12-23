@@ -1,0 +1,15 @@
+flowchart LR
+    subgraph LocalTrusted["Trusted Local Environment"]
+        Raw["Synthetic Tables\n(customers, transactions, device_logins, promotions)"] --> Clean["Cleaning & Deduplication\n(privacy.py / features.py)"]
+        Clean --> Features["Point-in-Time Features\n(No Future Leakage, < event_ts)"]
+        Features --> Split["Time-Based Split\nTrain / Val / Holdout Test"]
+        Split --> Models["Rule Baseline vs LogReg vs HistGradientBoosting\n(train.py)"]
+        Models --> BatchCLI["Batch Prediction CLI\n(predict.py)"]
+        BatchCLI --> Queue["Analyst Review Queue\n(Risk Score, Rank, Reason Codes)"]
+        Queue --> Human["Human Fraud Analyst\n(PENDING -> Final Decision)"]
+    end
+    subgraph Controls["Privacy & Security Controls"]
+        Mask["PII Masking / Pseudonymization\n+ Redacted Logs"]
+    end
+    Clean -.-> Mask
+    BatchCLI -.-> Mask

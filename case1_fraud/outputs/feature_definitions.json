@@ -1,0 +1,21 @@
+{
+  "amount": "Transaction amount (> 0).",
+  "tx_count_1h": "Prior customer transaction count strictly before event_ts within 1 hour.",
+  "tx_count_24h": "Prior customer transaction count strictly before event_ts within 24 hours.",
+  "tx_sum_24h": "Prior customer transaction spend strictly before event_ts within 24 hours.",
+  "cust_hist_tx_count": "Total prior customer transactions strictly before event_ts.",
+  "amount_vs_hist_ratio": "Current amount divided by prior customer historical mean amount.",
+  "minutes_since_prev_tx": "Minutes elapsed since the customer's immediately prior transaction.",
+  "promo_reuse_count_7d": "Number of prior promo transactions by this customer in the last 7 days.",
+  "login_count_24h": "Prior login events strictly before event_ts within 24 hours.",
+  "failed_login_count_24h": "Prior failed login attempts strictly before event_ts within 24 hours.",
+  "distinct_devices_7d": "Distinct device_id values seen in prior logins within 7 days.",
+  "most_recent_login_is_new_device": "1 if the customer's latest prior login introduced a previously unseen device.",
+  "minutes_since_last_login": "Minutes elapsed since the customer's latest login prior to event_ts.",
+  "account_age_hours": "Hours elapsed between signup_ts and event_ts.",
+  "has_promo": "1 if a promotion code was applied.",
+  "promo_discount_pct": "Promotion discount percentage from promotions catalog.",
+  "is_high_risk_campaign": "1 if promo_code belongs to a high-abuse acquisition campaign.",
+  "is_web_channel": "1 if channel == 'web'.",
+  "is_mobile_channel": "1 if channel == 'mobile'."
+}

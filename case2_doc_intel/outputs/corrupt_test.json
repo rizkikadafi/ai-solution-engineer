@@ -1,0 +1,11 @@
+{
+  "source_file": "inv_009_corrupt.pdf",
+  "status": "rejected_invalid_file",
+  "sensitivity": "standard",
+  "llm_backend_used": "none",
+  "extracted": null,
+  "error_message": "Malformed or unreadable PDF: PdfStreamError",
+  "latency_ms": 0.56,
+  "prompt_tokens": null,
+  "completion_tokens": null
+}

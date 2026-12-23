@@ -1,0 +1,5 @@
+promo_code,discount_pct,max_uses_per_customer,is_high_risk_campaign
+WELCOME10,10.0,1,1
+PAYDAY20,20.0,2,1
+LOYAL5,5.0,10,0
+FLASH15,15.0,3,0

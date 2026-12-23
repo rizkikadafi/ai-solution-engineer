@@ -1,0 +1,1167 @@
+[
+  {
+    "transaction_id": "tx_003798",
+    "customer_ref": "cust_f03a80df556e251b",
+    "risk_score": 0.999919,
+    "risk_rank": 1,
+    "reason_codes": [
+      "HIGH_TX_VELOCITY_1H",
+      "RECENT_FAILED_LOGINS_24H",
+      "HIGH_RISK_PROMO_CAMPAIGN",
+      "REPEATED_PROMO_USAGE_7D"
+    ],
+    "model_version": "fraud-v0.1.0",
+    "review_status": "PENDING_ANALYST_REVIEW"
+  },
+  {
+    "transaction_id": "tx_003301",
+    "customer_ref": "cust_a148e3f76a18c8fa",
+    "risk_score": 0.999848,
+    "risk_rank": 2,
+    "reason_codes": [
+      "HIGH_TX_VELOCITY_1H",
+      "RECENT_FAILED_LOGINS_24H",
+      "HIGH_RISK_PROMO_CAMPAIGN"
+    ],
+    "model_version": "fraud-v0.1.0",
+    "review_status": "PENDING_ANALYST_REVIEW"
+  },
+  {
+    "transaction_id": "tx_003554",
+    "customer_ref": "cust_56d3a63cea9074c1",
+    "risk_score": 0.999825,
+    "risk_rank": 3,
+    "reason_codes": [
+      "HIGH_TX_VELOCITY_1H",
+      "RECENT_FAILED_LOGINS_24H",
+      "HIGH_RISK_PROMO_CAMPAIGN"
+    ],
+    "model_version": "fraud-v0.1.0",
+    "review_status": "PENDING_ANALYST_REVIEW"
+  },
+  {
+    "transaction_id": "tx_003406",
+    "customer_ref": "cust_b0450279dc05f617",
+    "risk_score": 0.999823,
+    "risk_rank": 4,
+    "reason_codes": [
+      "HIGH_TX_VELOCITY_1H",
+      "AMOUNT_SPIKE_VS_HISTORY",
+      "RECENT_FAILED_LOGINS_24H",
+      "HIGH_RISK_PROMO_CAMPAIGN"
+    ],
+    "model_version": "fraud-v0.1.0",
+    "review_status": "PENDING_ANALYST_REVIEW"
+  },
+  {
+    "transaction_id": "tx_003797",
+    "customer_ref": "cust_f03a80df556e251b",
+    "risk_score": 0.999798,
+    "risk_rank": 5,
+    "reason_codes": [
+      "AMOUNT_SPIKE_VS_HISTORY",
+      "RECENT_FAILED_LOGINS_24H",
+      "HIGH_RISK_PROMO_CAMPAIGN",
+      "REPEATED_PROMO_USAGE_7D"
+    ],
+    "model_version": "fraud-v0.1.0",
+    "review_status": "PENDING_ANALYST_REVIEW"
+  },
+  {
+    "transaction_id": "tx_003799",
+    "customer_ref": "cust_f03a80df556e251b",
+    "risk_score": 0.999672,
+    "risk_rank": 6,
+    "reason_codes": [
+      "HIGH_TX_VELOCITY_1H",
+      "RECENT_FAILED_LOGINS_24H",
+      "HIGH_RISK_PROMO_CAMPAIGN",
+      "REPEATED_PROMO_USAGE_7D"
+    ],
+    "model_version": "fraud-v0.1.0",
+    "review_status": "PENDING_ANALYST_REVIEW"
+  },
+  {
+    "transaction_id": "tx_003475",
+    "customer_ref": "cust_18456428421fc003",
+    "risk_score": 0.999473,
+    "risk_rank": 7,
+    "reason_codes": [
+      "RECENT_FAILED_LOGINS_24H",
+      "HIGH_RISK_PROMO_CAMPAIGN"
+    ],
+    "model_version": "fraud-v0.1.0",
+    "review_status": "PENDING_ANALYST_REVIEW"
+  },
+  {
+    "transaction_id": "tx_003770",
+    "customer_ref": "cust_20a3414994e575b7",
+    "risk_score": 0.999344,
+    "risk_rank": 8,
+    "reason_codes": [
+      "RECENT_FAILED_LOGINS_24H",
+      "HIGH_RISK_PROMO_CAMPAIGN"
+    ],
+    "model_version": "fraud-v0.1.0",
+    "review_status": "PENDING_ANALYST_REVIEW"
+  },
+  {
+    "transaction_id": "tx_003771",
+    "customer_ref": "cust_20a3414994e575b7",
+    "risk_score": 0.998962,
+    "risk_rank": 9,
+    "reason_codes": [
+      "HIGH_TX_VELOCITY_1H",
+      "RECENT_FAILED_LOGINS_24H",
+      "HIGH_RISK_PROMO_CAMPAIGN"
+    ],
+    "model_version": "fraud-v0.1.0",
+    "review_status": "PENDING_ANALYST_REVIEW"
+  },
+  {
+    "transaction_id": "tx_003347",
+    "customer_ref": "cust_06a2a6c68fe5ecde",
+    "risk_score": 0.998489,
+    "risk_rank": 10,
+    "reason_codes": [
+      "RECENT_FAILED_LOGINS_24H",
+      "HIGH_RISK_PROMO_CAMPAIGN"
+    ],
+    "model_version": "fraud-v0.1.0",
+    "review_status": "PENDING_ANALYST_REVIEW"
+  },
+  {
+    "transaction_id": "tx_003405",
+    "customer_ref": "cust_b0450279dc05f617",
+    "risk_score": 0.998472,
+    "risk_rank": 11,
+    "reason_codes": [
+      "AMOUNT_SPIKE_VS_HISTORY",
+      "RECENT_FAILED_LOGINS_24H",
+      "HIGH_RISK_PROMO_CAMPAIGN"
+    ],
+    "model_version": "fraud-v0.1.0",
+    "review_status": "PENDING_ANALYST_REVIEW"
+  },
+  {
+    "transaction_id": "tx_003898",
+    "customer_ref": "cust_f524dd409890300e",
+    "risk_score": 0.998113,
+    "risk_rank": 12,
+    "reason_codes": [
+      "HIGH_TX_VELOCITY_1H",
+      "AMOUNT_SPIKE_VS_HISTORY",
+      "RECENT_FAILED_LOGINS_24H",
+      "HIGH_RISK_PROMO_CAMPAIGN",
+      "REPEATED_PROMO_USAGE_7D"
+    ],
+    "model_version": "fraud-v0.1.0",
+    "review_status": "PENDING_ANALYST_REVIEW"
+  },
+  {
+    "transaction_id": "tx_003897",
+    "customer_ref": "cust_f524dd409890300e",
+    "risk_score": 0.997819,
+    "risk_rank": 13,
+    "reason_codes": [
+      "HIGH_TX_VELOCITY_1H",
+      "AMOUNT_SPIKE_VS_HISTORY",
+      "RECENT_FAILED_LOGINS_24H",
+      "HIGH_RISK_PROMO_CAMPAIGN"
+    ],
+    "model_version": "fraud-v0.1.0",
+    "review_status": "PENDING_ANALYST_REVIEW"
+  },
+  {
+    "transaction_id": "tx_003074",
+    "customer_ref": "cust_a564684971f91ccf",
+    "risk_score": 0.997766,
+    "risk_rank": 14,
+    "reason_codes": [
+      "AMOUNT_SPIKE_VS_HISTORY",
+      "RECENT_FAILED_LOGINS_24H",
+      "HIGH_RISK_PROMO_CAMPAIGN"
+    ],
+    "model_version": "fraud-v0.1.0",
+    "review_status": "PENDING_ANALYST_REVIEW"
+  },
+  {
+    "transaction_id": "tx_003281",
+    "customer_ref": "cust_a527f3ab0444d186",
+    "risk_score": 0.997314,
+    "risk_rank": 15,
+    "reason_codes": [
+      "RECENT_FAILED_LOGINS_24H",
+      "HIGH_RISK_PROMO_CAMPAIGN"
+    ],
+    "model_version": "fraud-v0.1.0",
+    "review_status": "PENDING_ANALYST_REVIEW"
+  },
+  {
+    "transaction_id": "tx_003553",
+    "customer_ref": "cust_56d3a63cea9074c1",
+    "risk_score": 0.997225,
+    "risk_rank": 16,
+    "reason_codes": [
+      "RECENT_FAILED_LOGINS_24H",
+      "HIGH_RISK_PROMO_CAMPAIGN"
+    ],
+    "model_version": "fraud-v0.1.0",
+    "review_status": "PENDING_ANALYST_REVIEW"
+  },
+  {
+    "transaction_id": "tx_003300",
+    "customer_ref": "cust_a148e3f76a18c8fa",
+    "risk_score": 0.99633,
+    "risk_rank": 17,
+    "reason_codes": [
+      "AMOUNT_SPIKE_VS_HISTORY",
+      "RECENT_FAILED_LOGINS_24H",
+      "HIGH_RISK_PROMO_CAMPAIGN"
+    ],
+    "model_version": "fraud-v0.1.0",
+    "review_status": "PENDING_ANALYST_REVIEW"
+  },
+  {
+    "transaction_id": "tx_003275",
+    "customer_ref": "cust_67565bc117db032c",
+    "risk_score": 0.996027,
+    "risk_rank": 18,
+    "reason_codes": [
+      "AMOUNT_SPIKE_VS_HISTORY",
+      "HIGH_RISK_PROMO_CAMPAIGN"
+    ],
+    "model_version": "fraud-v0.1.0",
+    "review_status": "PENDING_ANALYST_REVIEW"
+  },
+  {
+    "transaction_id": "tx_003896",
+    "customer_ref": "cust_f524dd409890300e",
+    "risk_score": 0.987438,
+    "risk_rank": 19,
+    "reason_codes": [
+      "AMOUNT_SPIKE_VS_HISTORY",
+      "RECENT_FAILED_LOGINS_24H",
+      "HIGH_RISK_PROMO_CAMPAIGN"
+    ],
+    "model_version": "fraud-v0.1.0",
+    "review_status": "PENDING_ANALYST_REVIEW"
+  },
+  {
+    "transaction_id": "tx_003072",
+    "customer_ref": "cust_98c9a6b8fb9c0683",
+    "risk_score": 0.985262,
+    "risk_rank": 20,
+    "reason_codes": [
+      "RECENT_FAILED_LOGINS_24H",
+      "HIGH_RISK_PROMO_CAMPAIGN"
+    ],
+    "model_version": "fraud-v0.1.0",
+    "review_status": "PENDING_ANALYST_REVIEW"
+  },
+  {
+    "transaction_id": "tx_003542",
+    "customer_ref": "cust_957d4bb51bc9c77c",
+    "risk_score": 0.983096,
+    "risk_rank": 21,
+    "reason_codes": [
+      "AMOUNT_SPIKE_VS_HISTORY",
+      "RECENT_FAILED_LOGINS_24H",
+      "HIGH_RISK_PROMO_CAMPAIGN"
+    ],
+    "model_version": "fraud-v0.1.0",
+    "review_status": "PENDING_ANALYST_REVIEW"
+  },
+  {
+    "transaction_id": "tx_003407",
+    "customer_ref": "cust_b0450279dc05f617",
+    "risk_score": 0.969395,
+    "risk_rank": 22,
+    "reason_codes": [
+      "HIGH_TX_VELOCITY_1H",
+      "RECENT_FAILED_LOGINS_24H",
+      "HIGH_RISK_PROMO_CAMPAIGN",
+      "REPEATED_PROMO_USAGE_7D"
+    ],
+    "model_version": "fraud-v0.1.0",
+    "review_status": "PENDING_ANALYST_REVIEW"
+  },
+  {
+    "transaction_id": "tx_003194",
+    "customer_ref": "cust_3eb1a7f2aedc8da9",
+    "risk_score": 0.913205,
+    "risk_rank": 23,
+    "reason_codes": [
+      "HIGH_RISK_PROMO_CAMPAIGN"
+    ],
+    "model_version": "fraud-v0.1.0",
+    "review_status": "PENDING_ANALYST_REVIEW"
+  },
+  {
+    "transaction_id": "tx_003234",
+    "customer_ref": "cust_fb83b39c2296fd36",
+    "risk_score": 0.760866,
+    "risk_rank": 24,
+    "reason_codes": [
+      "AMOUNT_SPIKE_VS_HISTORY",
+      "NEW_DEVICE_LOGIN"
+    ],
+    "model_version": "fraud-v0.1.0",
+    "review_status": "PENDING_ANALYST_REVIEW"
+  },
+  {
+    "transaction_id": "tx_003626",
+    "customer_ref": "cust_93db1e62794bcbfa",
+    "risk_score": 0.651294,
+    "risk_rank": 25,
+    "reason_codes": [
+      "ELEVATED_COMPOSITE_RISK"
+    ],
+    "model_version": "fraud-v0.1.0",
+    "review_status": "PENDING_ANALYST_REVIEW"
+  },
+  {
+    "transaction_id": "tx_003666",
+    "customer_ref": "cust_c53e9457dd9ec264",
+    "risk_score": 0.601931,
+    "risk_rank": 26,
+    "reason_codes": [
+      "ELEVATED_COMPOSITE_RISK"
+    ],
+    "model_version": "fraud-v0.1.0",
+    "review_status": "PENDING_ANALYST_REVIEW"
+  },
+  {
+    "transaction_id": "tx_003129",
+    "customer_ref": "cust_d7daf85f3859cbe5",
+    "risk_score": 0.264989,
+    "risk_rank": 27,
+    "reason_codes": [
+      "ELEVATED_COMPOSITE_RISK"
+    ],
+    "model_version": "fraud-v0.1.0",
+    "review_status": "PENDING_ANALYST_REVIEW"
+  },
+  {
+    "transaction_id": "tx_003779",
+    "customer_ref": "cust_f9689859068c6c5a",
+    "risk_score": 0.231172,
+    "risk_rank": 28,
+    "reason_codes": [
+      "AMOUNT_SPIKE_VS_HISTORY"
+    ],
+    "model_version": "fraud-v0.1.0",
+    "review_status": "PENDING_ANALYST_REVIEW"
+  },
+  {
+    "transaction_id": "tx_003209",
+    "customer_ref": "cust_8bad99c61fa7adcc",
+    "risk_score": 0.186329,
+    "risk_rank": 29,
+    "reason_codes": [
+      "AMOUNT_SPIKE_VS_HISTORY"
+    ],
+    "model_version": "fraud-v0.1.0",
+    "review_status": "PENDING_ANALYST_REVIEW"
+  },
+  {
+    "transaction_id": "tx_003465",
+    "customer_ref": "cust_1f38270885c6d965",
+    "risk_score": 0.172094,
+    "risk_rank": 30,
+    "reason_codes": [
+      "NEW_DEVICE_LOGIN",
+      "HIGH_RISK_PROMO_CAMPAIGN"
+    ],
+    "model_version": "fraud-v0.1.0",
+    "review_status": "PENDING_ANALYST_REVIEW"
+  },
+  {
+    "transaction_id": "tx_003147",
+    "customer_ref": "cust_1ed5ea3abf257c3b",
+    "risk_score": 0.159311,
+    "risk_rank": 31,
+    "reason_codes": [
+      "ELEVATED_COMPOSITE_RISK"
+    ],
+    "model_version": "fraud-v0.1.0",
+    "review_status": "PENDING_ANALYST_REVIEW"
+  },
+  {
+    "transaction_id": "tx_003855",
+    "customer_ref": "cust_3cf5f3d219df4ba5",
+    "risk_score": 0.137497,
+    "risk_rank": 32,
+    "reason_codes": [
+      "ELEVATED_COMPOSITE_RISK"
+    ],
+    "model_version": "fraud-v0.1.0",
+    "review_status": "PENDING_ANALYST_REVIEW"
+  },
+  {
+    "transaction_id": "tx_003646",
+    "customer_ref": "cust_23a0c0ec11821af6",
+    "risk_score": 0.111542,
+    "risk_rank": 33,
+    "reason_codes": [
+      "HIGH_RISK_PROMO_CAMPAIGN"
+    ],
+    "model_version": "fraud-v0.1.0",
+    "review_status": "PENDING_ANALYST_REVIEW"
+  },
+  {
+    "transaction_id": "tx_003167",
+    "customer_ref": "cust_49caa9ad20546e0e",
+    "risk_score": 0.089874,
+    "risk_rank": 34,
+    "reason_codes": [
+      "HIGH_RISK_PROMO_CAMPAIGN"
+    ],
+    "model_version": "fraud-v0.1.0",
+    "review_status": "PENDING_ANALYST_REVIEW"
+  },
+  {
+    "transaction_id": "tx_003282",
+    "customer_ref": "cust_2f03ed3aca640755",
+    "risk_score": 0.042623,
+    "risk_rank": 35,
+    "reason_codes": [
+      "HIGH_RISK_PROMO_CAMPAIGN"
+    ],
+    "model_version": "fraud-v0.1.0",
+    "review_status": "PENDING_ANALYST_REVIEW"
+  },
+  {
+    "transaction_id": "tx_003229",
+    "customer_ref": "cust_f7f7632f466cf815",
+    "risk_score": 0.042021,
+    "risk_rank": 36,
+    "reason_codes": [
+      "HIGH_TX_VELOCITY_1H",
+      "RECENT_FAILED_LOGINS_24H",
+      "REPEATED_PROMO_USAGE_7D"
+    ],
+    "model_version": "fraud-v0.1.0",
+    "review_status": "PENDING_ANALYST_REVIEW"
+  },
+  {
+    "transaction_id": "tx_003176",
+    "customer_ref": "cust_cd0eb610b2132f5d",
+    "risk_score": 0.033017,
+    "risk_rank": 37,
+    "reason_codes": [
+      "HIGH_RISK_PROMO_CAMPAIGN"
+    ],
+    "model_version": "fraud-v0.1.0",
+    "review_status": "PENDING_ANALYST_REVIEW"
+  },
+  {
+    "transaction_id": "tx_003049",
+    "customer_ref": "cust_8487472d56defa4a",
+    "risk_score": 0.030653,
+    "risk_rank": 38,
+    "reason_codes": [
+      "ELEVATED_COMPOSITE_RISK"
+    ],
+    "model_version": "fraud-v0.1.0",
+    "review_status": "PENDING_ANALYST_REVIEW"
+  },
+  {
+    "transaction_id": "tx_004000",
+    "customer_ref": "cust_8bbfd1e15c80a59e",
+    "risk_score": 0.028545,
+    "risk_rank": 39,
+    "reason_codes": [
+      "ELEVATED_COMPOSITE_RISK"
+    ],
+    "model_version": "fraud-v0.1.0",
+    "review_status": "PENDING_ANALYST_REVIEW"
+  },
+  {
+    "transaction_id": "tx_003349",
+    "customer_ref": "cust_a00989f42e99f659",
+    "risk_score": 0.025508,
+    "risk_rank": 40,
+    "reason_codes": [
+      "ELEVATED_COMPOSITE_RISK"
+    ],
+    "model_version": "fraud-v0.1.0",
+    "review_status": "PENDING_ANALYST_REVIEW"
+  },
+  {
+    "transaction_id": "tx_003643",
+    "customer_ref": "cust_fcf68a586eb62d14",
+    "risk_score": 0.024976,
+    "risk_rank": 41,
+    "reason_codes": [
+      "HIGH_RISK_PROMO_CAMPAIGN"
+    ],
+    "model_version": "fraud-v0.1.0",
+    "review_status": "PENDING_ANALYST_REVIEW"
+  },
+  {
+    "transaction_id": "tx_003952",
+    "customer_ref": "cust_adc98cccc6e2f440",
+    "risk_score": 0.024569,
+    "risk_rank": 42,
+    "reason_codes": [
+      "NEW_DEVICE_LOGIN",
+      "HIGH_RISK_PROMO_CAMPAIGN"
+    ],
+    "model_version": "fraud-v0.1.0",
+    "review_status": "PENDING_ANALYST_REVIEW"
+  },
+  {
+    "transaction_id": "tx_003021",
+    "customer_ref": "cust_904445e6ebf797a5",
+    "risk_score": 0.022247,
+    "risk_rank": 43,
+    "reason_codes": [
+      "ELEVATED_COMPOSITE_RISK"
+    ],
+    "model_version": "fraud-v0.1.0",
+    "review_status": "PENDING_ANALYST_REVIEW"
+  },
+  {
+    "transaction_id": "tx_003999",
+    "customer_ref": "cust_4f8c429ba26044f2",
+    "risk_score": 0.021068,
+    "risk_rank": 44,
+    "reason_codes": [
+      "ELEVATED_COMPOSITE_RISK"
+    ],
+    "model_version": "fraud-v0.1.0",
+    "review_status": "PENDING_ANALYST_REVIEW"
+  },
+  {
+    "transaction_id": "tx_003221",
+    "customer_ref": "cust_bd545f01d8a94939",
+    "risk_score": 0.018822,
+    "risk_rank": 45,
+    "reason_codes": [
+      "HIGH_RISK_PROMO_CAMPAIGN",
+      "REPEATED_PROMO_USAGE_7D"
+    ],
+    "model_version": "fraud-v0.1.0",
+    "review_status": "PENDING_ANALYST_REVIEW"
+  },
+  {
+    "transaction_id": "tx_003504",
+    "customer_ref": "cust_930f108bf32344f2",
+    "risk_score": 0.015737,
+    "risk_rank": 46,
+    "reason_codes": [
+      "ELEVATED_COMPOSITE_RISK"
+    ],
+    "model_version": "fraud-v0.1.0",
+    "review_status": "PENDING_ANALYST_REVIEW"
+  },
+  {
+    "transaction_id": "tx_003530",
+    "customer_ref": "cust_813db33d91f5c0d1",
+    "risk_score": 0.014345,
+    "risk_rank": 47,
+    "reason_codes": [
+      "AMOUNT_SPIKE_VS_HISTORY",
+      "RECENT_FAILED_LOGINS_24H",
+      "HIGH_RISK_PROMO_CAMPAIGN"
+    ],
+    "model_version": "fraud-v0.1.0",
+    "review_status": "PENDING_ANALYST_REVIEW"
+  },
+  {
+    "transaction_id": "tx_003463",
+    "customer_ref": "cust_8e16453ec5f72fbd",
+    "risk_score": 0.010734,
+    "risk_rank": 48,
+    "reason_codes": [
+      "ELEVATED_COMPOSITE_RISK"
+    ],
+    "model_version": "fraud-v0.1.0",
+    "review_status": "PENDING_ANALYST_REVIEW"
+  },
+  {
+    "transaction_id": "tx_003575",
+    "customer_ref": "cust_8501e3ac036bbc2b",
+    "risk_score": 0.010118,
+    "risk_rank": 49,
+    "reason_codes": [
+      "HIGH_RISK_PROMO_CAMPAIGN"
+    ],
+    "model_version": "fraud-v0.1.0",
+    "review_status": "PENDING_ANALYST_REVIEW"
+  },
+  {
+    "transaction_id": "tx_003495",
+    "customer_ref": "cust_3a18c798f22f6265",
+    "risk_score": 0.009785,
+    "risk_rank": 50,
+    "reason_codes": [
+      "NEW_DEVICE_LOGIN"
+    ],
+    "model_version": "fraud-v0.1.0",
+    "review_status": "PENDING_ANALYST_REVIEW"
+  },
+  {
+    "transaction_id": "tx_003291",
+    "customer_ref": "cust_b9f54c0afe05c449",
+    "risk_score": 0.008919,
+    "risk_rank": 51,
+    "reason_codes": [
+      "RECENT_FAILED_LOGINS_24H",
+      "HIGH_RISK_PROMO_CAMPAIGN"
+    ],
+    "model_version": "fraud-v0.1.0",
+    "review_status": "BELOW_THRESHOLD"
+  },
+  {
+    "transaction_id": "tx_003268",
+    "customer_ref": "cust_3a812a6c0b40b994",
+    "risk_score": 0.008682,
+    "risk_rank": 52,
+    "reason_codes": [
+      "ELEVATED_COMPOSITE_RISK"
+    ],
+    "model_version": "fraud-v0.1.0",
+    "review_status": "BELOW_THRESHOLD"
+  },
+  {
+    "transaction_id": "tx_003678",
+    "customer_ref": "cust_0c7c0a144f37305e",
+    "risk_score": 0.008515,
+    "risk_rank": 53,
+    "reason_codes": [
+      "ELEVATED_COMPOSITE_RISK"
+    ],
+    "model_version": "fraud-v0.1.0",
+    "review_status": "BELOW_THRESHOLD"
+  },
+  {
+    "transaction_id": "tx_003279",
+    "customer_ref": "cust_8bad99c61fa7adcc",
+    "risk_score": 0.008289,
+    "risk_rank": 54,
+    "reason_codes": [
+      "ELEVATED_COMPOSITE_RISK"
+    ],
+    "model_version": "fraud-v0.1.0",
+    "review_status": "BELOW_THRESHOLD"
+  },
+  {
+    "transaction_id": "tx_003703",
+    "customer_ref": "cust_45ff80e3dc40f972",
+    "risk_score": 0.008044,
+    "risk_rank": 55,
+    "reason_codes": [
+      "HIGH_RISK_PROMO_CAMPAIGN"
+    ],
+    "model_version": "fraud-v0.1.0",
+    "review_status": "BELOW_THRESHOLD"
+  },
+  {
+    "transaction_id": "tx_003033",
+    "customer_ref": "cust_92bfa968127252fc",
+    "risk_score": 0.007734,
+    "risk_rank": 56,
+    "reason_codes": [
+      "ELEVATED_COMPOSITE_RISK"
+    ],
+    "model_version": "fraud-v0.1.0",
+    "review_status": "BELOW_THRESHOLD"
+  },
+  {
+    "transaction_id": "tx_003267",
+    "customer_ref": "cust_957d4bb51bc9c77c",
+    "risk_score": 0.007582,
+    "risk_rank": 57,
+    "reason_codes": [
+      "ELEVATED_COMPOSITE_RISK"
+    ],
+    "model_version": "fraud-v0.1.0",
+    "review_status": "BELOW_THRESHOLD"
+  },
+  {
+    "transaction_id": "tx_003998",
+    "customer_ref": "cust_bd545f01d8a94939",
+    "risk_score": 0.00743,
+    "risk_rank": 58,
+    "reason_codes": [
+      "HIGH_RISK_PROMO_CAMPAIGN"
+    ],
+    "model_version": "fraud-v0.1.0",
+    "review_status": "BELOW_THRESHOLD"
+  },
+  {
+    "transaction_id": "tx_003161",
+    "customer_ref": "cust_d5497c532b3bd5a9",
+    "risk_score": 0.006322,
+    "risk_rank": 59,
+    "reason_codes": [
+      "AMOUNT_SPIKE_VS_HISTORY",
+      "HIGH_RISK_PROMO_CAMPAIGN"
+    ],
+    "model_version": "fraud-v0.1.0",
+    "review_status": "BELOW_THRESHOLD"
+  },
+  {
+    "transaction_id": "tx_003316",
+    "customer_ref": "cust_ab8fb14160032424",
+    "risk_score": 0.005675,
+    "risk_rank": 60,
+    "reason_codes": [
+      "AMOUNT_SPIKE_VS_HISTORY",
+      "NEW_DEVICE_LOGIN",
+      "HIGH_RISK_PROMO_CAMPAIGN"
+    ],
+    "model_version": "fraud-v0.1.0",
+    "review_status": "BELOW_THRESHOLD"
+  },
+  {
+    "transaction_id": "tx_003294",
+    "customer_ref": "cust_8d3e84a1dfb8c3a5",
+    "risk_score": 0.005431,
+    "risk_rank": 61,
+    "reason_codes": [
+      "ELEVATED_COMPOSITE_RISK"
+    ],
+    "model_version": "fraud-v0.1.0",
+    "review_status": "BELOW_THRESHOLD"
+  },
+  {
+    "transaction_id": "tx_003772",
+    "customer_ref": "cust_9ec6d572e8b181e6",
+    "risk_score": 0.005404,
+    "risk_rank": 62,
+    "reason_codes": [
+      "ELEVATED_COMPOSITE_RISK"
+    ],
+    "model_version": "fraud-v0.1.0",
+    "review_status": "BELOW_THRESHOLD"
+  },
+  {
+    "transaction_id": "tx_003265",
+    "customer_ref": "cust_3ca8a6f0f41c5aa4",
+    "risk_score": 0.005056,
+    "risk_rank": 63,
+    "reason_codes": [
+      "ELEVATED_COMPOSITE_RISK"
+    ],
+    "model_version": "fraud-v0.1.0",
+    "review_status": "BELOW_THRESHOLD"
+  },
+  {
+    "transaction_id": "tx_003745",
+    "customer_ref": "cust_c70b98903d8aedf8",
+    "risk_score": 0.004468,
+    "risk_rank": 64,
+    "reason_codes": [
+      "ELEVATED_COMPOSITE_RISK"
+    ],
+    "model_version": "fraud-v0.1.0",
+    "review_status": "BELOW_THRESHOLD"
+  },
+  {
+    "transaction_id": "tx_003595",
+    "customer_ref": "cust_2206f45515d2b0e0",
+    "risk_score": 0.00429,
+    "risk_rank": 65,
+    "reason_codes": [
+      "HIGH_RISK_PROMO_CAMPAIGN"
+    ],
+    "model_version": "fraud-v0.1.0",
+    "review_status": "BELOW_THRESHOLD"
+  },
+  {
+    "transaction_id": "tx_003835",
+    "customer_ref": "cust_0114a45029883300",
+    "risk_score": 0.004106,
+    "risk_rank": 66,
+    "reason_codes": [
+      "ELEVATED_COMPOSITE_RISK"
+    ],
+    "model_version": "fraud-v0.1.0",
+    "review_status": "BELOW_THRESHOLD"
+  },
+  {
+    "transaction_id": "tx_003917",
+    "customer_ref": "cust_1e7e4361c541d74d",
+    "risk_score": 0.003648,
+    "risk_rank": 67,
+    "reason_codes": [
+      "AMOUNT_SPIKE_VS_HISTORY",
+      "RECENT_FAILED_LOGINS_24H"
+    ],
+    "model_version": "fraud-v0.1.0",
+    "review_status": "BELOW_THRESHOLD"
+  },
+  {
+    "transaction_id": "tx_003344",
+    "customer_ref": "cust_ee0a048c2a2f3563",
+    "risk_score": 0.00353,
+    "risk_rank": 68,
+    "reason_codes": [
+      "ELEVATED_COMPOSITE_RISK"
+    ],
+    "model_version": "fraud-v0.1.0",
+    "review_status": "BELOW_THRESHOLD"
+  },
+  {
+    "transaction_id": "tx_003126",
+    "customer_ref": "cust_97e8090c178618ea",
+    "risk_score": 0.003451,
+    "risk_rank": 69,
+    "reason_codes": [
+      "ELEVATED_COMPOSITE_RISK"
+    ],
+    "model_version": "fraud-v0.1.0",
+    "review_status": "BELOW_THRESHOLD"
+  },
+  {
+    "transaction_id": "tx_003760",
+    "customer_ref": "cust_4bf5d2c7f90452f9",
+    "risk_score": 0.003434,
+    "risk_rank": 70,
+    "reason_codes": [
+      "ELEVATED_COMPOSITE_RISK"
+    ],
+    "model_version": "fraud-v0.1.0",
+    "review_status": "BELOW_THRESHOLD"
+  },
+  {
+    "transaction_id": "tx_003137",
+    "customer_ref": "cust_3a812a6c0b40b994",
+    "risk_score": 0.003416,
+    "risk_rank": 71,
+    "reason_codes": [
+      "HIGH_RISK_PROMO_CAMPAIGN"
+    ],
+    "model_version": "fraud-v0.1.0",
+    "review_status": "BELOW_THRESHOLD"
+  },
+  {
+    "transaction_id": "tx_003726",
+    "customer_ref": "cust_a4f91cc2f2f8d115",
+    "risk_score": 0.003386,
+    "risk_rank": 72,
+    "reason_codes": [
+      "ELEVATED_COMPOSITE_RISK"
+    ],
+    "model_version": "fraud-v0.1.0",
+    "review_status": "BELOW_THRESHOLD"
+  },
+  {
+    "transaction_id": "tx_003220",
+    "customer_ref": "cust_fbd2e21bf9120859",
+    "risk_score": 0.003376,
+    "risk_rank": 73,
+    "reason_codes": [
+      "ELEVATED_COMPOSITE_RISK"
+    ],
+    "model_version": "fraud-v0.1.0",
+    "review_status": "BELOW_THRESHOLD"
+  },
+  {
+    "transaction_id": "tx_003158",
+    "customer_ref": "cust_3717316073a79d8a",
+    "risk_score": 0.003315,
+    "risk_rank": 74,
+    "reason_codes": [
+      "AMOUNT_SPIKE_VS_HISTORY",
+      "RECENT_FAILED_LOGINS_24H"
+    ],
+    "model_version": "fraud-v0.1.0",
+    "review_status": "BELOW_THRESHOLD"
+  },
+  {
+    "transaction_id": "tx_003552",
+    "customer_ref": "cust_6b81bab3d2c76b94",
+    "risk_score": 0.003299,
+    "risk_rank": 75,
+    "reason_codes": [
+      "ELEVATED_COMPOSITE_RISK"
+    ],
+    "model_version": "fraud-v0.1.0",
+    "review_status": "BELOW_THRESHOLD"
+  },
+  {
+    "transaction_id": "tx_003249",
+    "customer_ref": "cust_10694a2b2fdf7560",
+    "risk_score": 0.003206,
+    "risk_rank": 76,
+    "reason_codes": [
+      "AMOUNT_SPIKE_VS_HISTORY",
+      "HIGH_RISK_PROMO_CAMPAIGN"
+    ],
+    "model_version": "fraud-v0.1.0",
+    "review_status": "BELOW_THRESHOLD"
+  },
+  {
+    "transaction_id": "tx_003808",
+    "customer_ref": "cust_f32d2e4a5bd9dd15",
+    "risk_score": 0.00311,
+    "risk_rank": 77,
+    "reason_codes": [
+      "AMOUNT_SPIKE_VS_HISTORY",
+      "NEW_DEVICE_LOGIN",
+      "HIGH_RISK_PROMO_CAMPAIGN"
+    ],
+    "model_version": "fraud-v0.1.0",
+    "review_status": "BELOW_THRESHOLD"
+  },
+  {
+    "transaction_id": "tx_003560",
+    "customer_ref": "cust_18456428421fc003",
+    "risk_score": 0.00305,
+    "risk_rank": 78,
+    "reason_codes": [
+      "ELEVATED_COMPOSITE_RISK"
+    ],
+    "model_version": "fraud-v0.1.0",
+    "review_status": "BELOW_THRESHOLD"
+  },
+  {
+    "transaction_id": "tx_003987",
+    "customer_ref": "cust_eaa7a769db63c7fc",
+    "risk_score": 0.00284,
+    "risk_rank": 79,
+    "reason_codes": [
+      "AMOUNT_SPIKE_VS_HISTORY",
+      "RECENT_FAILED_LOGINS_24H"
+    ],
+    "model_version": "fraud-v0.1.0",
+    "review_status": "BELOW_THRESHOLD"
+  },
+  {
+    "transaction_id": "tx_003146",
+    "customer_ref": "cust_c70b98903d8aedf8",
+    "risk_score": 0.002807,
+    "risk_rank": 80,
+    "reason_codes": [
+      "HIGH_RISK_PROMO_CAMPAIGN"
+    ],
+    "model_version": "fraud-v0.1.0",
+    "review_status": "BELOW_THRESHOLD"
+  },
+  {
+    "transaction_id": "tx_003939",
+    "customer_ref": "cust_a68517efe04a58c5",
+    "risk_score": 0.002787,
+    "risk_rank": 81,
+    "reason_codes": [
+      "HIGH_RISK_PROMO_CAMPAIGN"
+    ],
+    "model_version": "fraud-v0.1.0",
+    "review_status": "BELOW_THRESHOLD"
+  },
+  {
+    "transaction_id": "tx_003110",
+    "customer_ref": "cust_18456428421fc003",
+    "risk_score": 0.002689,
+    "risk_rank": 82,
+    "reason_codes": [
+      "ELEVATED_COMPOSITE_RISK"
+    ],
+    "model_version": "fraud-v0.1.0",
+    "review_status": "BELOW_THRESHOLD"
+  },
+  {
+    "transaction_id": "tx_003734",
+    "customer_ref": "cust_2f5ec4d7b5639194",
+    "risk_score": 0.002668,
+    "risk_rank": 83,
+    "reason_codes": [
+      "ELEVATED_COMPOSITE_RISK"
+    ],
+    "model_version": "fraud-v0.1.0",
+    "review_status": "BELOW_THRESHOLD"
+  },
+  {
+    "transaction_id": "tx_003601",
+    "customer_ref": "cust_a95482cfe256ab44",
+    "risk_score": 0.002647,
+    "risk_rank": 84,
+    "reason_codes": [
+      "ELEVATED_COMPOSITE_RISK"
+    ],
+    "model_version": "fraud-v0.1.0",
+    "review_status": "BELOW_THRESHOLD"
+  },
+  {
+    "transaction_id": "tx_003698",
+    "customer_ref": "cust_c70b98903d8aedf8",
+    "risk_score": 0.002609,
+    "risk_rank": 85,
+    "reason_codes": [
+      "ELEVATED_COMPOSITE_RISK"
+    ],
+    "model_version": "fraud-v0.1.0",
+    "review_status": "BELOW_THRESHOLD"
+  },
+  {
+    "transaction_id": "tx_003251",
+    "customer_ref": "cust_3c5776ea02187eff",
+    "risk_score": 0.002591,
+    "risk_rank": 86,
+    "reason_codes": [
+      "ELEVATED_COMPOSITE_RISK"
+    ],
+    "model_version": "fraud-v0.1.0",
+    "review_status": "BELOW_THRESHOLD"
+  },
+  {
+    "transaction_id": "tx_003425",
+    "customer_ref": "cust_da6185e5130a547e",
+    "risk_score": 0.002453,
+    "risk_rank": 87,
+    "reason_codes": [
+      "ELEVATED_COMPOSITE_RISK"
+    ],
+    "model_version": "fraud-v0.1.0",
+    "review_status": "BELOW_THRESHOLD"
+  },
+  {
+    "transaction_id": "tx_003839",
+    "customer_ref": "cust_fc11ef42a6f90fc2",
+    "risk_score": 0.002434,
+    "risk_rank": 88,
+    "reason_codes": [
+      "RECENT_FAILED_LOGINS_24H"
+    ],
+    "model_version": "fraud-v0.1.0",
+    "review_status": "BELOW_THRESHOLD"
+  },
+  {
+    "transaction_id": "tx_003100",
+    "customer_ref": "cust_03b3597598c51c3c",
+    "risk_score": 0.002306,
+    "risk_rank": 89,
+    "reason_codes": [
+      "ELEVATED_COMPOSITE_RISK"
+    ],
+    "model_version": "fraud-v0.1.0",
+    "review_status": "BELOW_THRESHOLD"
+  },
+  {
+    "transaction_id": "tx_003700",
+    "customer_ref": "cust_9ec6d572e8b181e6",
+    "risk_score": 0.002267,
+    "risk_rank": 90,
+    "reason_codes": [
+      "ELEVATED_COMPOSITE_RISK"
+    ],
+    "model_version": "fraud-v0.1.0",
+    "review_status": "BELOW_THRESHOLD"
+  },
+  {
+    "transaction_id": "tx_003381",
+    "customer_ref": "cust_811a8d969d8ac5d0",
+    "risk_score": 0.002109,
+    "risk_rank": 91,
+    "reason_codes": [
+      "ELEVATED_COMPOSITE_RISK"
+    ],
+    "model_version": "fraud-v0.1.0",
+    "review_status": "BELOW_THRESHOLD"
+  },
+  {
+    "transaction_id": "tx_003924",
+    "customer_ref": "cust_82771258574875f7",
+    "risk_score": 0.001935,
+    "risk_rank": 92,
+    "reason_codes": [
+      "NEW_DEVICE_LOGIN"
+    ],
+    "model_version": "fraud-v0.1.0",
+    "review_status": "BELOW_THRESHOLD"
+  },
+  {
+    "transaction_id": "tx_003753",
+    "customer_ref": "cust_6af39e68650c6e69",
+    "risk_score": 0.001895,
+    "risk_rank": 93,
+    "reason_codes": [
+      "ELEVATED_COMPOSITE_RISK"
+    ],
+    "model_version": "fraud-v0.1.0",
+    "review_status": "BELOW_THRESHOLD"
+  },
+  {
+    "transaction_id": "tx_003923",
+    "customer_ref": "cust_0cb6913088bb82a5",
+    "risk_score": 0.001894,
+    "risk_rank": 94,
+    "reason_codes": [
+      "ELEVATED_COMPOSITE_RISK"
+    ],
+    "model_version": "fraud-v0.1.0",
+    "review_status": "BELOW_THRESHOLD"
+  },
+  {
+    "transaction_id": "tx_003210",
+    "customer_ref": "cust_625b76070644ce20",
+    "risk_score": 0.001875,
+    "risk_rank": 95,
+    "reason_codes": [
+      "HIGH_RISK_PROMO_CAMPAIGN"
+    ],
+    "model_version": "fraud-v0.1.0",
+    "review_status": "BELOW_THRESHOLD"
+  },
+  {
+    "transaction_id": "tx_003737",
+    "customer_ref": "cust_da8d3a4f37925f7f",
+    "risk_score": 0.001845,
+    "risk_rank": 96,
+    "reason_codes": [
+      "ELEVATED_COMPOSITE_RISK"
+    ],
+    "model_version": "fraud-v0.1.0",
+    "review_status": "BELOW_THRESHOLD"
+  },
+  {
+    "transaction_id": "tx_003752",
+    "customer_ref": "cust_2125cb113eeb9c35",
+    "risk_score": 0.00183,
+    "risk_rank": 97,
+    "reason_codes": [
+      "ELEVATED_COMPOSITE_RISK"
+    ],
+    "model_version": "fraud-v0.1.0",
+    "review_status": "BELOW_THRESHOLD"
+  },
+  {
+    "transaction_id": "tx_003377",
+    "customer_ref": "cust_113d3a636d382b06",
+    "risk_score": 0.00183,
+    "risk_rank": 98,
+    "reason_codes": [
+      "AMOUNT_SPIKE_VS_HISTORY",
+      "RECENT_FAILED_LOGINS_24H",
+      "HIGH_RISK_PROMO_CAMPAIGN"
+    ],
+    "model_version": "fraud-v0.1.0",
+    "review_status": "BELOW_THRESHOLD"
+  },
+  {
+    "transaction_id": "tx_003358",
+    "customer_ref": "cust_fa5bd51ea41ebafd",
+    "risk_score": 0.001742,
+    "risk_rank": 99,
+    "reason_codes": [
+      "HIGH_RISK_PROMO_CAMPAIGN"
+    ],
+    "model_version": "fraud-v0.1.0",
+    "review_status": "BELOW_THRESHOLD"
+  },
+  {
+    "transaction_id": "tx_003736",
+    "customer_ref": "cust_113d3a636d382b06",
+    "risk_score": 0.001724,
+    "risk_rank": 100,
+    "reason_codes": [
+      "HIGH_RISK_PROMO_CAMPAIGN"
+    ],
+    "model_version": "fraud-v0.1.0",
+    "review_status": "BELOW_THRESHOLD"
+  }
+]

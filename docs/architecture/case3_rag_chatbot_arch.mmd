@@ -1,0 +1,16 @@
+flowchart LR
+    subgraph UserBoundary["User & Role Boundary"]
+        User["Employee Query\n+ UserContext(role)"] --> GuardIn["Input & Injection Guardrail"]
+    end
+    subgraph TrustedLocal["Trusted Local RAG Environment"]
+        KB["Approved Synthetic SOPs\n(Roles: employee / finance / hr_admin)"] --> Index["Section Chunking & Local Embeddings\n(Ollama nomic-embed-text)"]
+        GuardIn -->|Injection Blocked| SafeRefusal["Safe Refusal Response\n(No Fabrication)"]
+        GuardIn -->|Clean Query| RBAC["Fail-Closed RBAC Filter\n(Enforced BEFORE Retrieval)"]
+        RBAC --> Retriever["Cosine Similarity Retriever\n(top_k=4, min_similarity=0.72)"]
+        Index --> Retriever
+        Retriever --> DocGuard["Document Prompt-Injection\nSanitizer / Context Isolation"]
+        DocGuard -->|No Authorized Context| SafeRefusal
+        DocGuard -->|Grounded Context| OllamaLLM["Local Ollama Chat Model\n(llama3.1:8b, temp=0.0)"]
+        OllamaLLM -->|INSUFFICIENT_CONTEXT| SafeRefusal
+        OllamaLLM -->|Grounded| Response["Grounded Answer + Citations"]
+    end

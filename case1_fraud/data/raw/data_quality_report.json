@@ -1,0 +1,13 @@
+{
+  "seed": 42,
+  "customers_rows": 500,
+  "blocked_customers_non_fraud_note": 24,
+  "transactions_raw_rows": 4080,
+  "device_logins_raw_rows": 3368,
+  "promotions_rows": 4,
+  "injected_missing_customer_id": 60,
+  "injected_inconsistent_customer_id_casing": 80,
+  "injected_negative_amounts": 20,
+  "injected_duplicate_transactions": 80,
+  "injected_duplicate_logins": 66
+}

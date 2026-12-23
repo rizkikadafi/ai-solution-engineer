@@ -1,0 +1,11 @@
+CONFIDENTIAL VENDOR INVOICE
+Invoice Number: INV-2026-008
+Vendor: PT Rahasia Sejahtera
+Invoice Date: 2026-11-18
+Currency: IDR
+Tax Amount: 220000
+Total Amount: 2220000
+Billing Contact: billing.secret@vteki-demo.test
+Phone: +62 812-3456-7890
+NPWP: 01.234.567.8-901.000
+Account No: 1234567890

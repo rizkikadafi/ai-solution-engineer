@@ -1,0 +1,45 @@
+digraph Case1Arch {
+    rankdir=TB;
+    bgcolor="white";
+    fontname="DejaVu Sans";
+    node [shape=box, style="rounded,filled", fillcolor="#F8FAFC", color="#334155", fontname="DejaVu Sans", fontsize=10, margin="0.14,0.08"];
+    edge [color="#475569", fontname="DejaVu Sans", fontsize=9];
+
+    subgraph cluster_trusted {
+        label="Trusted Local Environment (100% Offline scikit-learn)";
+        style="rounded,filled";
+        fillcolor="#F1F5F9";
+        color="#0F172A";
+        fontsize=11;
+
+        {
+            rank=same;
+            Raw [label="4 Synthetic Tables\n(customers, transactions,\ndevice_logins, promotions)"];
+            Clean [label="Cleaning & Deduplication\n(privacy.py / features.py)"];
+            Features [label="Point-in-Time Features\n(19 features, strictly < event_ts)"];
+            Split [label="Time-Based Split\nTrain (2,352) / Val (588) / Test (980)"];
+            Raw -> Clean -> Features -> Split;
+        }
+        {
+            rank=same;
+            Human [label="Human Fraud Analyst\n(PENDING -> Final Decision)", fillcolor="#E0F2FE", color="#0369A1"];
+            Queue [label="Analyst Review Queue\n(risk_score, rank, reason_codes)"];
+            BatchCLI [label="Batch Prediction CLI\n(predict.py, top_k=50)"];
+            Models [label="Rule Baseline vs LogReg\nvs HistGradientBoosting (PR-AUC 0.9212)"];
+            Models -> BatchCLI -> Queue -> Human;
+        }
+        Split -> Models;
+    }
+
+    subgraph cluster_privacy {
+        label="Privacy & Security Controls";
+        style="dashed,rounded";
+        color="#0F766E";
+        fontsize=10;
+
+        Mask [label="Drop Direct PII (email, ip_address) | Pseudonymize customer_id -> customer_ref | Sanitize Logs", fillcolor="#ECFDF5", color="#047857"];
+    }
+
+    Clean -> Mask [style=dashed, dir=none, color="#047857"];
+    BatchCLI -> Mask [style=dashed, dir=none, color="#047857"];
+}

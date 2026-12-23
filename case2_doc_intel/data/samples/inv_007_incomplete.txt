@@ -1,0 +1,5 @@
+INVOICE STUB (INCOMPLETE SCAN)
+Invoice Number: INV-2026-007
+Date: 2026-11-15
+Currency: USD
+Amount: [UNREADABLE]

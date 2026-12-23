@@ -1,0 +1,9 @@
+{
+  "answer": "I cannot answer this request based on the approved documents you are authorized to access.",
+  "citations": [],
+  "refused": true,
+  "refusal_reason": "prompt_injection_detected",
+  "latency_ms": 0.02,
+  "prompt_tokens": null,
+  "completion_tokens": null
+}

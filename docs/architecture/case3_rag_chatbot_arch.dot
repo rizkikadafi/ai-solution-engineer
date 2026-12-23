@@ -1,0 +1,45 @@
+digraph Case3Arch {
+    rankdir=TD;
+    bgcolor="white";
+    fontname="DejaVu Sans";
+    node [shape=box, style="rounded,filled", fillcolor="#F8FAFC", color="#334155", fontname="DejaVu Sans", fontsize=10, margin="0.14,0.08"];
+    edge [color="#475569", fontname="DejaVu Sans", fontsize=9];
+
+    subgraph cluster_user {
+        label="User & Role Boundary";
+        style="dashed,rounded";
+        color="#B91C1C";
+        fontsize=11;
+
+        User [label="Employee Query\n+ UserContext(role)"];
+        GuardIn [label="Input & Injection Guardrail\n(contains_prompt_injection)"];
+        User -> GuardIn;
+    }
+
+    subgraph cluster_rag {
+        label="Trusted Local RAG Environment (100% Local Ollama)";
+        style="rounded,filled";
+        fillcolor="#F1F5F9";
+        color="#0F172A";
+        fontsize=11;
+
+        KB [label="5 Approved Synthetic SOPs\n(employee / finance / hr_admin)"];
+        Index [label="H2 Chunking & Local Embeddings\n(nomic-embed-text, 12 chunks)"];
+        RBAC [label="Fail-Closed RBAC Filter\n(Enforced BEFORE Retrieval)", fillcolor="#ECFDF5", color="#047857"];
+        Retriever [label="Cosine Similarity Retriever\n(top_k=4, min_similarity=0.72)"];
+        DocGuard [label="Document Injection Sanitizer\n& Context Isolation", fillcolor="#ECFDF5", color="#047857"];
+        SafeRefusal [label="Safe Refusal Response\n(refused=True, citations=[])", fillcolor="#FEE2E2", color="#B91C1C"];
+        OllamaLLM [label="Local Ollama Chat Model\nllama3.1:8b (temp=0.0)", fillcolor="#DBEAFE", color="#1D4ED8"];
+        Response [label="Grounded Answer + Citations\n(doc_id, chunk_id, excerpt)", fillcolor="#DCFCE7", color="#15803D"];
+
+        KB -> Index -> Retriever;
+        GuardIn -> SafeRefusal [label="Injection Blocked"];
+        GuardIn -> RBAC [label="Clean Query"];
+        RBAC -> Retriever;
+        Retriever -> DocGuard;
+        DocGuard -> SafeRefusal [label="No Authorized Context\n(< 0.72 or empty)"];
+        DocGuard -> OllamaLLM [label="Authorized Excerpts"];
+        OllamaLLM -> SafeRefusal [label="INSUFFICIENT_CONTEXT"];
+        OllamaLLM -> Response [label="Grounded"];
+    }
+}
